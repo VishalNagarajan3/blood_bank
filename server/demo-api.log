@@ -1,0 +1,18 @@
+
+> blood-bank-api@1.0.1 dev:demo
+> nodemon src/demoServer.js
+
+[33m[nodemon] 3.1.14[39m
+[33m[nodemon] to restart at any time, enter `rs`[39m
+[33m[nodemon] watching path(s): *.*[39m
+[33m[nodemon] watching extensions: js,mjs,cjs,json[39m
+[32m[nodemon] starting `node src/demoServer.js`[39m
+Demo blood bank API running on port 5000
+Demo login: admin@bloodbank.com / password123
+[0mGET /api/health [32m200[0m 3.898 ms - 33[0m
+[0mGET /api/health [32m200[0m 0.472 ms - 33[0m
+[0mGET /api/health [32m200[0m 0.626 ms - 33[0m
+[0mGET /favicon.ico [33m404[0m 2.761 ms - 150[0m
+[0mGET /api/health [36m304[0m 0.635 ms - -[0m
+[0mGET /favicon.ico [33m404[0m 1.241 ms - 150[0m
+Terminate batch job (Y/N)? 

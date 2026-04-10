@@ -1,0 +1,16 @@
+{
+  "name": "blood-bank-management-system",
+  "version": "1.0.1",
+  "private": true,
+  "description": "MERN Blood Bank Management System with authentication, donors, requests, and inventory.",
+  "scripts": {
+    "install:all": "npm --prefix server install && npm --prefix client install",
+    "dev": "concurrently \"npm --prefix server run dev\" \"npm --prefix client run dev\"",
+    "dev:demo": "concurrently \"npm --prefix server run dev:demo\" \"npm --prefix client run dev\"",
+    "start": "npm --prefix server start",
+    "lint": "npm --prefix client run lint"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
